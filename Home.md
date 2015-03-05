@@ -5,11 +5,10 @@ I think It does.
 
 Some Basics step by step : 
 step 0: As a crow funder, the device out of the box has the hardware self test program on it, 
-	so it is not plus & play.
-	To flash it with a program, you need to use the Arduino IDE (development plateform).
-	note : The phone/desktop app (when ready), will be able to flash new code without Arduino.
+	so it is NOT plus & play.
+	To flash the CBT with a program, you need to use the Arduino IDE (development plateform).
+	Note : The phone/desktop app (when ready), will be able to flash new code without Arduino.
 	Install Arduino IDE (here)
-
 	The programs for the CBT are on Github (here : https://github.com/CANBus-Triple/)
 	What programs do you find there : 
 	CANBus-Triple		: The car hacking platform
