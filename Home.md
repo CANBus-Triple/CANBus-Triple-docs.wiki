@@ -21,7 +21,9 @@ step 1: My CBT is ready to go.
 	- interract MATM (Man in the middle)
 
 step 2: I connect my app with USB to my laptop
+
 step 3: I connect my app with bluetooth to my portable device
+
 step 4: what do I see...
 
 
