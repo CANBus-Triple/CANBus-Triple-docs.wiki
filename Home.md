@@ -9,16 +9,16 @@ As a crow funder, the device out of the box has the hardware self test program o
 so it is NOT plug & play.  
 To flash the CBT with a program, you need to use the Arduino IDE (development plateform).  
 Note : The phone/desktop app (when ready), will be able to flash new code without Arduino.  
-How to install Arduino IDE (https://canb.us/getting-started "Building section")  
-The programs for the CBT are on Github (here : https://github.com/CANBus-Triple/)  
-	What programs do you find there :  
-- CANBus-Triple		: The car hacking platform  
-- CBT-BLE112-Firmware	: BGScript code for CANBus Triple BLE112 bluetooth module.  
-- CANBus-Triple-Bootloader:   
+
+How to proceed : (http://docs.canb.us/firmware/main.html)  
+Check-points :
+- use Arduino 1.6.1.  
+- be sure to restart the Arduino environment to make the changes effective.  
+- select the right board (Menu: Tools/Board/CANBus Triple) before the upload operation.  
 
 ##step 1: 
 My CBT is ready to go.
-	Two ways to plug it in my car  
+	Two ways to plug it in my car:  
 - passively reads data  
 - interract MATM (Man in the middle)
 
